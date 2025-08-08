@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="container">
+      <div class="nav">
+        <div class="brand">
+          <div class="logo">SB</div>
+          <div>
+            <div style="font-weight: 700">Saikumar Ballanki</div>
+            <div style="font-size: 12px; color: var(--muted)">
+              Frontend Developer
+            </div>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <a href="./src/saiBallanki-v.1-1.pdf" class="btn btn-ghost"
+                >Resume</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div data-aos="fade-up">
+          <h1>
+            Hi, I'm
+            <span style="color: var(--accent)">Saikumar Ballanki</span> — I
+            build beautiful UIs
+          </h1>
+          <p class="muted">
+            I create clean, responsive websites and delightful user experiences.
+            Currently focusing on Back End Development.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">See my work</a>
+            <a class="btn btn-ghost" href="mailto:saikumarballanki000@gmail.com"
+              >Let's talk</a
+            >
+          </div>
+
+          <div
+            style="
+              margin-top: 22px;
+              display: flex;
+              gap: 10px;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                background: var(--card);
+                padding: 10px;
+                border-radius: 10px;
+                border: 1px solid rgba(255, 255, 255, 0.03);
+              "
+            >
+              <div style="font-weight: 700">1</div>
+              <div style="font-size: 12px; color: var(--muted)">
+                Years experience
+              </div>
+            </div>
+            <div
+              style="
+                background: var(--card);
+                padding: 10px;
+                border-radius: 10px;
+                border: 1px solid rgba(255, 255, 255, 0.03);
+              "
+            >
+              <div style="font-weight: 700">8</div>
+              <div style="font-size: 12px; color: var(--muted)">Projects</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" data-aos="fade-left">
+          <img class="profile-img" src="./src/sai.jpg" alt="Profile" />
+        </aside>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <h2 class="section-title">
+          About <span class="muted">— who I am</span>
+        </h2>
+        <div class="two-col">
+          <div data-aos="fade-up">
+            <p class="muted">
+              I'm a frontend developer who loves turning designs into fast,
+              accessible, and polished websites. I enjoy working with modern
+              JavaScript frameworks, CSS, and building components that are
+              reusable and testable.
+            </p>
+
+            <ul style="margin-top: 12px">
+              <li class="muted">• Building responsive UI with HTML, CSS, JS</li>
+              <li class="muted">
+                • Experience with React, Next.js, Tailwind CSS
+              </li>
+              <li class="muted">• Accessibility & performance focused</li>
+            </ul>
+          </div>
+          <div class="contact-card" data-aos="fade-up" data-aos-delay="80">
+            <strong>Quick facts</strong>
+            <p class="muted" style="margin: 8px 0">
+              Location: Visakhapatanam, India
+            </p>
+            <p class="muted" style="margin: 8px 0">
+              Email:
+              <a href="mailto:saikumarballanki000@gmail.com"
+                >saikumarballanki000@gmail.com</a
+              >
+            </p>
+            <p class="muted" style="margin: 8px 0">
+              Available for: Freelance / Full-time
+            </p>
+            <div style="margin-top: 10px; padding-top: 5px">
+              <a class="btn btn-primary" href="#contact">Hire me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <h2 class="section-title">
+          Skills <span class="muted">— tools & tech</span>
+        </h2>
+        <div class="skills" data-aos="fade-up">
+          <div class="skill">Java</div>
+          <div class="skill">Python</div>
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">React</div>
+          <div class="skill">Next.js</div>
+          <div class="skill">Tailwind CSS</div>
+          <div class="skill">MongoDB</div>
+          <div class="skill">Git</div>
+          <div class="skill">Figma</div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <h2 class="section-title">
+          Projects <span class="muted">— highlights</span>
+        </h2>
+        <div class="grid">
+          <!-- Project 1 -->
+          <article class="card" data-aos="zoom-in">
+            <img src="./src/Screenshot 2025-07-15 121543.png" alt="Project 1" />
+            <h3 style="margin: 6px 0">Full Stack Online Shopping E-com</h3>
+            <p class="muted" style="font-size: 14px">
+              A responsive e‑commerce demo built with React and Stripe
+              integration.
+            </p>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 10px;
+              "
+            >
+              <div class="tags">
+                <span class="tag">React</span>
+                <span class="tag">Stripe</span>
+              </div>
+              <a
+                href="https://github.com/ballanki204/E-comers"
+                class="btn btn-ghost"
+                >View</a
+              >
+              <a
+                href="./src/Recording 2025-07-15 121206.mp4"
+                class="btn btn-ghost"
+                >Demo</a
+              >
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card" data-aos="zoom-in" data-aos-delay="60">
+            <img src="./src/Screenshot 2025-08-08 155354.png" alt="Project 2" />
+            <h3 style="margin: 6px 0">Bharath Pay Landing Page</h3>
+            <p class="muted" style="font-size: 14px">
+              A marketing landing page with smooth animations and accessibility
+              improvements.
+            </p>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 10px;
+              "
+            >
+              <div class="tags">
+                <span class="tag">React</span><span class="tag">Tailwind</span>
+              </div>
+              <a
+                href="https://github.com/ballanki204/landing"
+                class="btn btn-ghost"
+                >View</a
+              >
+              <a
+                href="./src/Recording 2025-07-17 211706.mp4"
+                class="btn btn-ghost"
+                >Demo</a
+              >
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card" data-aos="zoom-in" data-aos-delay="120">
+            <img src="./src/Screenshot 2025-08-08 161539.png" alt="Project 3" />
+            <h3 style="margin: 6px 0">Quiz App</h3>
+            <p class="muted" style="font-size: 14px">
+              A small quiz app built with React — focus on state management and
+              testing.
+            </p>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 10px;
+              "
+            >
+              <div class="tags">
+                <span class="tag">React</span>
+              </div>
+              <a
+                href="https://github.com/ballanki204/Clone_Gemini/tree/main/quiz-app"
+                class="btn btn-ghost"
+                >View</a
+              >
+              <a
+                href="./src/Recording 2025-08-08 161514.mp4"
+                class="btn btn-ghost"
+                >Demo</a
+              >
+            </div>
+          </article>
+          <!-- Project 4 -->
+          <article class="card" data-aos="zoom-in" data-aos-delay="120">
+            <img src="./src/Screenshot 2025-08-04 233502.png" alt="Project 3" />
+            <h3 style="margin: 6px 0">Full Stack Online Grocery E-com</h3>
+            <p class="muted" style="font-size: 14px">
+              A responsive e‑commerce demo built with React and Stripe
+              integration.
+            </p>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 10px;
+              "
+            >
+              <div class="tags">
+                <span class="tag">React</span>
+              </div>
+              <a
+                href="https://github.com/ballanki204/Clone_Gemini/tree/main/quiz-app"
+                class="btn btn-ghost"
+                >View</a
+              >
+              <a
+                href="./src/Recording 2025-08-08 161514.mp4"
+                class="btn btn-ghost"
+                >Demo</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- RESUME + CONTACT -->
+      <section id="contact">
+        <h2 class="section-title">
+          Resume & Contact <span class="muted">— get in touch</span>
+        </h2>
+        <div class="two-col">
+          <div data-aos="fade-up">
+            <p class="muted">
+              Download my resume or send a message. Replace the resume.pdf link
+              with your actual file or host it on Google Drive / GitHub.
+            </p>
+            <p style="margin-top: 12px">
+              <a
+                class="btn btn-primary"
+                id="downloadResume"
+                href="./src/saiBallanki-v.1-1.pdf"
+                >Download Resume (PDF)</a
+              >
+            </p>
+
+            <form
+              style="
+                margin-top: 18px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+              "
+              onsubmit="return handleForm(event)"
+            >
+              <input
+                name="name"
+                placeholder="Your name"
+                style="
+                  padding: 10px;
+                  border-radius: 8px;
+                  background: transparent;
+                  border: 1px solid rgba(255, 255, 255, 0.04);
+                  color: inherit;
+                "
+              />
+              <input
+                name="email"
+                placeholder="Email"
+                style="
+                  padding: 10px;
+                  border-radius: 8px;
+                  background: transparent;
+                  border: 1px solid rgba(255, 255, 255, 0.04);
+                  color: inherit;
+                "
+              />
+              <textarea
+                name="message"
+                rows="4"
+                placeholder="Message"
+                style="
+                  padding: 10px;
+                  border-radius: 8px;
+                  background: transparent;
+                  border: 1px solid rgba(255, 255, 255, 0.04);
+                  color: inherit;
+                "
+              ></textarea>
+              <button class="btn btn-primary" type="submit">Send</button>
+            </form>
+          </div>
+
+          <aside class="contact-card" data-aos="fade-left">
+            <strong>Contact</strong>
+            <p class="muted" style="margin: 8px 0">
+              Email:
+              <a href="mailto:saikumarballanki000@gmail.com"
+                >saikumarballanki000@gmail.com</a
+              >
+            </p>
+
+            <p class="muted" style="margin: 8px 0">
+              LinkedIn:
+              <a href="https://www.linkedin.com/in/saikumar-ballanki-2015ab323/"
+                >/in/saikumar-ballanki</a
+              >
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div
+          style="
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+          "
+        >
+          <div class="muted">
+            ©<span id="year"></span>saikumarballanki All rights reserved.
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
